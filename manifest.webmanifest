@@ -1,0 +1,28 @@
+{
+  "name": "ARCHE",
+  "short_name": "ARCHE",
+  "description": "Votre ciel de naissance, vos 8 fonctions, votre personnage et ce qui mûrit avec l'âge.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1120",
+  "theme_color": "#141b30",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
