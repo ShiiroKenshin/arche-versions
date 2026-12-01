@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330" role="img" aria-label="انقروا على «تشغيل على أي حال».">
+  <rect width="560" height="330" fill="#0b5ea8"/>
+  <text x="532" y="58" text-anchor="start" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="25" fill="#ffffff" direction="rtl">قام Windows بحماية الكمبيوتر</text>
+  <text x="532" y="98" text-anchor="start" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="15" fill="#ffffff" direction="rtl">منع Microsoft Defender SmartScreen تطبيقًا غير معروف من البدء. قد</text>
+  <text x="532" y="120" text-anchor="start" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="15" fill="#ffffff" direction="rtl">يعرّض تشغيل هذا التطبيق الكمبيوتر للخطر.</text>
+  <text x="532" y="156" text-anchor="start" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="15" fill="#ffffff" direction="rtl">التطبيق: <tspan font-weight="600">ARCHE-…-Setup.exe</tspan></text>
+  <text x="532" y="180" text-anchor="start" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="15" fill="#ffffff" direction="rtl">الناشر: <tspan font-weight="600">ناشر غير معروف</tspan></text>
+  <rect x="24" y="268" width="190" height="38" fill="#0b5ea8" stroke="#ffffff" stroke-width="2"/>
+  <text x="119" y="293" text-anchor="middle" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="15" fill="#ffffff" direction="rtl">عدم التشغيل</text>
+  <rect x="228" y="268" width="190" height="38" fill="#0b5ea8" stroke="#ffffff" stroke-width="2"/>
+  <text x="323" y="293" text-anchor="middle" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="15" fill="#ffffff" direction="rtl">تشغيل على أي حال</text>
+  <rect x="221" y="261" width="204" height="52" rx="8" fill="none" stroke="#ffd84a" stroke-width="4"/>
+</svg>
